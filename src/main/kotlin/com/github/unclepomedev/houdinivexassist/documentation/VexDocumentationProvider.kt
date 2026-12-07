@@ -19,11 +19,11 @@ class VexDocumentationProvider : AbstractDocumentationProvider() {
         Collections.synchronizedMap(
             object : LinkedHashMap<String, String>(MAX_DOC_CACHE_ENTRIES, 0.75f, true) {
                 override fun removeEldestEntry(
-                    eldest: MutableMap.MutableEntry<String, String>?
+                    eldest: MutableMap.MutableEntry<String, String>?,
                 ): Boolean {
                     return size > MAX_DOC_CACHE_ENTRIES
                 }
-            }
+            },
         )
 
     override fun getCustomDocumentationElement(
@@ -32,12 +32,11 @@ class VexDocumentationProvider : AbstractDocumentationProvider() {
         contextElement: PsiElement?,
         targetOffset: Int,
     ): PsiElement? {
-        if (
-            contextElement?.node?.elementType == VexTypes.IDENTIFIER &&
-                contextElement.parent is VexCallExpr &&
-                (contextElement.parent as VexCallExpr).identifier == contextElement
-        ) {
-            return contextElement
+        if (contextElement != null && contextElement.node?.elementType == VexTypes.IDENTIFIER) {
+            val parent = contextElement.parent
+            if (parent is VexCallExpr && parent.identifier == contextElement) {
+                return contextElement
+            }
         }
         return super.getCustomDocumentationElement(editor, file, contextElement, targetOffset)
     }

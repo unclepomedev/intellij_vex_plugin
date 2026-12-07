@@ -7,7 +7,7 @@ import java.util.*
 class VexInlayHintsProviderTest : InlayHintsProviderTestCase() {
 
     private fun hasBackgroundPresentation(
-        presentation: com.intellij.codeInsight.hints.presentation.InlayPresentation
+        presentation: com.intellij.codeInsight.hints.presentation.InlayPresentation,
     ): Boolean =
         hasBackgroundPresentation(presentation, Collections.newSetFromMap(IdentityHashMap()))
 
@@ -38,14 +38,14 @@ class VexInlayHintsProviderTest : InlayHintsProviderTestCase() {
                 is List<*> ->
                     value
                         .filterIsInstance<
-                            com.intellij.codeInsight.hints.presentation.InlayPresentation
+                            com.intellij.codeInsight.hints.presentation.InlayPresentation,
                         >()
                         .forEach { if (hasBackgroundPresentation(it, visited)) return true }
 
                 is Array<*> ->
                     value
                         .filterIsInstance<
-                            com.intellij.codeInsight.hints.presentation.InlayPresentation
+                            com.intellij.codeInsight.hints.presentation.InlayPresentation,
                         >()
                         .forEach { if (hasBackgroundPresentation(it, visited)) return true }
             }
@@ -130,7 +130,7 @@ class VexInlayHintsProviderTest : InlayHintsProviderTestCase() {
                         collector.collect(element, editor, sink)
                         super.visitElement(element)
                     }
-                }
+                },
             )
         }
 

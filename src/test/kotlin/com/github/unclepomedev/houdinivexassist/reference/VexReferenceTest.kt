@@ -190,7 +190,7 @@ class VexReferenceTest : VexTestBase() {
                 newVarName = 2;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -213,7 +213,7 @@ class VexReferenceTest : VexTestBase() {
                 paramNew = 10;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -245,7 +245,7 @@ class VexReferenceTest : VexTestBase() {
                 newName();
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -274,7 +274,7 @@ class VexReferenceTest : VexTestBase() {
                 newName();
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -330,7 +330,7 @@ class VexReferenceTest : VexTestBase() {
                 add(1, 2);
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -404,7 +404,7 @@ class VexReferenceTest : VexTestBase() {
                 add(1, 2);
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -513,7 +513,7 @@ class VexReferenceTest : VexTestBase() {
                 add(1, 2);
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -554,7 +554,7 @@ class VexReferenceTest : VexTestBase() {
                 NewStruct s;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -598,7 +598,7 @@ class VexReferenceTest : VexTestBase() {
                 s.new_field = 1;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -656,7 +656,7 @@ class VexReferenceTest : VexTestBase() {
         val settings =
             com.intellij.openapi.application.ApplicationManager.getApplication()
                 .getService(
-                    com.github.unclepomedev.houdinivexassist.settings.VexSettingsState::class.java
+                    com.github.unclepomedev.houdinivexassist.settings.VexSettingsState::class.java,
                 )
         val oldPath = settings.includePath
         try {

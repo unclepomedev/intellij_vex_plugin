@@ -44,7 +44,7 @@ class VexCompletionTest : VexTestBase() {
                 MyAwesomeStruct<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -67,7 +67,7 @@ class VexCompletionTest : VexTestBase() {
                 my_local_var<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -88,7 +88,7 @@ class VexCompletionTest : VexTestBase() {
                 my_param_val<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -116,7 +116,7 @@ class VexCompletionTest : VexTestBase() {
                 int my_future_var = 1;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -149,7 +149,7 @@ class VexCompletionTest : VexTestBase() {
                     }
                 }
                 """
-                    .trimIndent()
+                    .trimIndent(),
             )
         } else {
             val shadowVarCount = lookups.count { it.lookupString == "my_shadow_var" }
@@ -202,7 +202,7 @@ class VexCompletionTest : VexTestBase() {
                 myCar.speed<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
 
         val nestedCode =
@@ -243,7 +243,7 @@ class VexCompletionTest : VexTestBase() {
                 myCar.engine.power<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -327,7 +327,7 @@ class VexCompletionTest : VexTestBase() {
                 int <caret>my_var;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
 
         val code2 =
@@ -346,7 +346,7 @@ class VexCompletionTest : VexTestBase() {
             """
             void myFunc(int <caret>, float b) {}
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -371,7 +371,7 @@ class VexCompletionTest : VexTestBase() {
                 vector pos = vector<caret>(1.0, 2.0, 3.0);
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
 
         val code2 =
@@ -394,7 +394,7 @@ class VexCompletionTest : VexTestBase() {
                 vector a = vector(float<caret>);
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
 
         val code3 =
@@ -417,7 +417,7 @@ class VexCompletionTest : VexTestBase() {
                 float<caret>[] my_array;
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -447,7 +447,7 @@ class VexCompletionTest : VexTestBase() {
                 my_zero_arg()<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -477,7 +477,7 @@ class VexCompletionTest : VexTestBase() {
                 my_arg_func(<caret>)
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -507,7 +507,7 @@ class VexCompletionTest : VexTestBase() {
                 my_arg_func(<caret>)
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -537,7 +537,7 @@ class VexCompletionTest : VexTestBase() {
                 my_arg_func(<caret>)
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 
@@ -567,7 +567,7 @@ class VexCompletionTest : VexTestBase() {
                 my_zero_arg()<caret>
             }
             """
-                .trimIndent()
+                .trimIndent(),
         )
     }
 

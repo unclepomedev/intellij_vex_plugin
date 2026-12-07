@@ -73,7 +73,7 @@ private object VexDotAccessCompletionHandler {
                 val memberName = declItem.identifier.text
                 if (memberName.isNotEmpty()) {
                     result.addElement(
-                        VexLookupElementFactory.createStructMember(memberName, typeString)
+                        VexLookupElementFactory.createStructMember(memberName, typeString),
                     )
                 }
             }
@@ -184,21 +184,21 @@ private object VexStandardCompletionHandler {
                 val name = variable.identifier.text
                 if (name.isNotEmpty() && seenNames.add(name)) {
                     result.addElement(
-                        VexLookupElementFactory.createVariable(name, isParameter = false)
+                        VexLookupElementFactory.createVariable(name, isParameter = false),
                     )
                 }
             } else if (variable is VexParameterDef) {
                 val name = variable.identifier.text
                 if (name.isNotEmpty() && seenNames.add(name)) {
                     result.addElement(
-                        VexLookupElementFactory.createVariable(name, isParameter = true)
+                        VexLookupElementFactory.createVariable(name, isParameter = true),
                     )
                 }
             } else if (variable is VexForeachVar) {
                 val name = variable.identifier.text
                 if (name.isNotEmpty() && seenNames.add(name)) {
                     result.addElement(
-                        VexLookupElementFactory.createVariable(name, isParameter = false)
+                        VexLookupElementFactory.createVariable(name, isParameter = false),
                     )
                 }
             }

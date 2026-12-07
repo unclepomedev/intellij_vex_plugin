@@ -48,7 +48,7 @@ class VexIncludePathResolutionTest : VexTestBase() {
         try {
             val frameworkDir =
                 tmpDir.resolve(
-                    "Frameworks/Houdini.framework/Versions/Current/Resources/houdini/vex/include"
+                    "Frameworks/Houdini.framework/Versions/Current/Resources/houdini/vex/include",
                 )
             Files.createDirectories(frameworkDir)
 
