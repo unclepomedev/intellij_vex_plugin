@@ -44,6 +44,7 @@ lp:
 
 check:
     ./gradlew check
+c: check
 
 fmt:
     ktfmt --kotlinlang-style .

@@ -16,7 +16,7 @@ class VexBuiltinVariableProvider {
             javaClass.classLoader.getResourceAsStream("type_inference_data.json")
                 ?: run {
                     logger.info(
-                        "type_inference_data.json not found in resources; builtin attribute types unavailable"
+                        "type_inference_data.json not found in resources; builtin attribute types unavailable",
                     )
                     return emptyMap()
                 }
